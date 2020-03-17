@@ -1,6 +1,6 @@
 Welcome to the workshop-all-topics wiki!
 
-org-mode is that a markdown flavor. not it is related to emacs.  don't remember why i asked that.
+org-mode is that a markdown flavor. maybe but it is related to emacs.  don't remember why i asked that.
 
 |one|two|three|
 |four|five|six|
